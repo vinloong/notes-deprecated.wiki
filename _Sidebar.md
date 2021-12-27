@@ -1,6 +1,5 @@
 # kubernetes
-  - [FAQ][faq]
+  - [FAQ](docs/kubernetes/k8s_faq.md)
 
 
 
-[faq]: docs/kubernetes/k8s_faq.md
