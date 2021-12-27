@@ -1,5 +1,5 @@
 # kubernetes
-  - [FAQ](docs/kubernetes/k8s_faq)
+  - [FAQ](https://github.com/wayloong/notes/wiki/k8s_faq)
 
 
 
